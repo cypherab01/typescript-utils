@@ -1,0 +1,29 @@
+{
+  "name": "@cypherab01/utils",
+  "version": "1.0.2",
+  "description": "A collection of TypeScript utilities",
+  "homepage": "https://github.com/cypherab01/utils#readme",
+  "bugs": {
+    "url": "https://github.com/cypherab01/utils/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cypherab01/utils.git"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "utils",
+    "typescript",
+    "helpers"
+  ],
+  "author": "cypherab01",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.2.0"
+  }
+}
